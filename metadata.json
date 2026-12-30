@@ -1,0 +1,8 @@
+{
+  "name": "After School Program Flyer Maker",
+  "description": "Customize titles, highlights, schedule, student & themes",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
