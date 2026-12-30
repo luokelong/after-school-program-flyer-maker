@@ -6,6 +6,10 @@
 
 Create warm, eye-catching after-school program flyers right from your browser in minutes—no design software required. **After School Program Flyer Maker** pairs a playful curved banner, two-line arched display title, pure-vector student reading illustration, bulleted program highlights, and three layered schedule and registration bars so teachers, school coordinators, and community organizers can export crisp US Letter or A4 vector PDFs ready for classroom handouts or hallway bulletin boards.
 
+Visit [https://printreadytool.com/tools/after-school-program-flyer-maker](https://printreadytool.com/tools/after-school-program-flyer-maker) to try out online tool.
+
+![After School Program Flyer Maker](https://static.printreadytool.com/tool-preview/1798603051060-m6tsie.png)
+
 ## Key Features
 
 - **100% Vector PDF Output** — Every arched headline character, floating book, smiling star, student illustration path, and schedule capsule bar exports as razor-sharp scalable vectors that print cleanly at any DPI.
@@ -21,21 +25,21 @@ Create warm, eye-catching after-school program flyers right from your browser in
 
 ### Print Themes
 
-| Theme | Tier | Visual Style | Best For |
-| --- | --- | --- | --- |
-| **Ink Saver** | Free | Crisp black-and-white low-ink line art with outlined banner, capsules, and monochrome illustration | Everyday backpack handouts and school photocopiers |
-| **Warm Peach** | Pro | Warm peach backdrop with burgundy banner and corner wave, navy arched lettering, and emerald schedule bars | Welcoming hallways, parent nights, and bulletin boards |
-| **Academy Navy** | Pro | Crisp ivory sheet with heritage navy accents, warm gold highlights, serif display lettering, and slate-blue bars | Formal academy clubs, tutoring programs, and school offices |
-| **Forest Mint** | Pro | Soft mint-cream backdrop with deep pine banner, terracotta highlight badge, and sage-emerald schedule bars | Nature clubs, arts studios, and community youth centers |
+| Theme            | Tier | Visual Style                                                                                                     | Best For                                                    |
+| ---------------- | ---- | ---------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------- |
+| **Ink Saver**    | Free | Crisp black-and-white low-ink line art with outlined banner, capsules, and monochrome illustration               | Everyday backpack handouts and school photocopiers          |
+| **Warm Peach**   | Pro  | Warm peach backdrop with burgundy banner and corner wave, navy arched lettering, and emerald schedule bars       | Welcoming hallways, parent nights, and bulletin boards      |
+| **Academy Navy** | Pro  | Crisp ivory sheet with heritage navy accents, warm gold highlights, serif display lettering, and slate-blue bars | Formal academy clubs, tutoring programs, and school offices |
+| **Forest Mint**  | Pro  | Soft mint-cream backdrop with deep pine banner, terracotta highlight badge, and sage-emerald schedule bars       | Nature clubs, arts studios, and community youth centers     |
 
 > All **Pro** themes can be previewed freely in real time before upgrading. Free-tier exports using the **Ink Saver** theme include a subtle centered `PrintReadyTool.com` footer credit; Pro members and Pro themes export completely watermark-free.
 
 ### Paper Sizes
 
-| Paper Size | Physical Dimensions | Print Points | Safe Inner Margin |
-| --- | --- | --- | --- |
-| **US Letter** *(Default)* | 8.5 × 11 in | 612 × 792 pt | 36 pt (0.5 in) on all sides |
-| **A4** | 210 × 297 mm | 595.28 × 841.89 pt | 36 pt (~12.7 mm) on all sides |
+| Paper Size                | Physical Dimensions | Print Points       | Safe Inner Margin             |
+| ------------------------- | ------------------- | ------------------ | ----------------------------- |
+| **US Letter** _(Default)_ | 8.5 × 11 in         | 612 × 792 pt       | 36 pt (0.5 in) on all sides   |
+| **A4**                    | 210 × 297 mm        | 595.28 × 841.89 pt | 36 pt (~12.7 mm) on all sides |
 
 ## How to Use
 
@@ -55,21 +59,27 @@ Create warm, eye-catching after-school program flyers right from your browser in
 ## Frequently Asked Questions
 
 ### Why is vector PDF better than an image flyer?
+
 A 100% vector PDF stores every curved letter, illustration curve, and capsule bar mathematically rather than as pixels, so your flyer prints razor-sharp on home inkjets, school photocopiers, and commercial printers alike.
 
 ### Can I hide the student illustration or remove one of the schedule bars?
+
 Yes. Click **Student: Shown** under **4. Student Illustration** to toggle the desk illustration off—the highlights and schedule bars automatically center cleanly on the page. Likewise, clearing any of the three fields under **3. Schedule & Contact Bars** hides that capsule without leaving a blank box.
 
 ### Can I preview Pro color themes before upgrading?
+
 Yes. You can switch freely among **Warm Peach**, **Academy Navy**, and **Forest Mint** while editing your flyer and inspect the live preview at any zoom level before choosing to download with Pro access or switching to **Ink Saver** for free export.
 
 ### Does the printed flyer include a watermark?
+
 Free-tier exports using the free **Ink Saver** theme include a small, non-intrusive `PrintReadyTool.com` credit centered near the bottom edge. Pro members export free themes without any credit, and Pro themes never include a watermark.
 
 ### What paper should I print my flyer on?
+
 Standard **24–28 lb (90–105 gsm)** paper works great for student backpack handouts and mass copies. For hallway posters, welcome boards, and classroom doors, **65–80 lb (176–216 gsm)** matte cardstock delivers crisp color and durability.
 
 ### Will my edits be saved if I close or refresh the page?
+
 Yes. All of your custom titles, highlights, schedule bars, illustration choices, paper size, and theme selection are automatically saved locally in your browser and restored when you return.
 
 ## Keywords
